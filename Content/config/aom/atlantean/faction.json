@@ -810,11 +810,13 @@
 					],
 					"bonuses": [
 						{
+							"description": "Classical Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 2
 						},
 						{
+							"description": "Classical Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 2
@@ -857,21 +859,25 @@
 					],
 					"bonuses": [
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 3
 						},
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 3
 						},
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel3",
 							"val": 1
 						},
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel4",
 							"val": 1
@@ -922,21 +928,25 @@
 					],
 					"bonuses": [
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 3
 						},
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 3
 						},
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel3",
 							"val": 2
 						},
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel4",
 							"val": 2
@@ -995,31 +1005,37 @@
 					],
 					"bonuses": [
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 3
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 3
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel3",
 							"val": 2
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel4",
 							"val": 2
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel5",
 							"val": 1
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel6",
 							"val": 1
