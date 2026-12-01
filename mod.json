@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.70",
+	"version": "0.0.71",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-atlantean",
 	"modType": "Expansion",
@@ -34,6 +34,10 @@
 			"Gaia Forest, Vortex, Hesperides and Tartarian Gate show their own cursor while choosing the target hex; summoning spells show how many creatures will appear",
 			"Return to Atlantis recognises summoned stacks reliably",
 			"Shorter hero specialty names: Favor: Automata, Favor: Titans, Sky Father"
+		],
+		"0.0.71": [
+			"The age bonuses (Classical, Heroic, Mythic and Wonder Age) now show their name in bonus lists",
+			"Mage Guild level 4 is animated on the town screen; Mage Guild level 5 animation redrawn"
 		]
 	},
 	"creatures": [
