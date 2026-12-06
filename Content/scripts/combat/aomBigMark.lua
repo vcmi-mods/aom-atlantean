@@ -1,7 +1,7 @@
 -- Giant Slayer (Katapeltes): bonus damage against two-hex units.
 -- The engine's per-trait damage bonus (HATES_TRAIT) only knows bonus markers and has no "two-hex" marker, so units with this ability, at battle start and each round start,
 -- mark living enemy two-hex units with a hidden AOM_BIG (lasts the battle; units summoned later are marked next round); the unit itself has HATES_TRAIT -> AOM_BIG.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

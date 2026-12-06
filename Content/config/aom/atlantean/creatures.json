@@ -28,7 +28,7 @@
 		},
 		"abilities": {
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 1,
 				"addInfo": {
@@ -257,7 +257,7 @@
 				"stacking": "aomMurmilloChampionExpEnemyDefenceReduction"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 2,
 				"addInfo": {
@@ -506,7 +506,7 @@
 				]
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {
@@ -736,7 +736,7 @@
 				"val": 50
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 4,
 				"addInfo": {
@@ -812,7 +812,7 @@
 		},
 		"abilities": {
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {
@@ -1083,7 +1083,7 @@
 				"type": "NO_DISTANCE_PENALTY"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 1,
 				"addInfo": {
@@ -1355,7 +1355,7 @@
 				"effectRange": "ONLY_DISTANCE_FIGHT"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 2,
 				"addInfo": {
@@ -1630,7 +1630,7 @@
 				"val": 50
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 4,
 				"addInfo": {
@@ -1737,7 +1737,7 @@
 				"type": "MECHANICAL"
 			},
 			"repair": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomMend",
 				"val": 3,
 				"addInfo": {
@@ -1746,7 +1746,7 @@
 				"icon": "aom/atlantean/abicons/repair.png"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 1,
 				"addInfo": {
@@ -1967,7 +1967,7 @@
 				"subtype": "damageTypeMelee"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 2,
 				"addInfo": {
@@ -2198,7 +2198,7 @@
 				"subtype": "poison"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {
@@ -2404,14 +2404,14 @@
 				"type": "FLYING"
 			},
 			"heal": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomMend",
 				"val": 4,
 				"addInfo": {},
 				"icon": "aom/atlantean/abicons/heal.png"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 2,
 				"addInfo": {
@@ -2641,7 +2641,7 @@
 				"val": 3
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 1,
 				"addInfo": {
@@ -2864,7 +2864,7 @@
 				"type": "FLYING"
 			},
 			"heal": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomMend",
 				"val": 6,
 				"addInfo": {
@@ -2873,7 +2873,7 @@
 				"icon": "aom/atlantean/abicons/heal.png"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {
@@ -3085,7 +3085,7 @@
 		},
 		"abilities": {
 			"charge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomCharge",
 				"val": 200,
 				"addInfo": {
@@ -3099,7 +3099,7 @@
 				"val": 25
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {
@@ -3302,7 +3302,7 @@
 		},
 		"abilities": {
 			"charge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomCharge",
 				"val": 200,
 				"addInfo": {
@@ -3316,7 +3316,7 @@
 				"val": 25
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 2,
 				"addInfo": {
@@ -3523,7 +3523,7 @@
 				"val": 25
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 1,
 				"addInfo": {
@@ -3773,7 +3773,7 @@
 				"type": "THREE_HEADED_ATTACK"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {
@@ -3980,7 +3980,7 @@
 				"type": "SHOOTS_ALL_ADJACENT"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 2,
 				"addInfo": {
@@ -4235,7 +4235,7 @@
 				"subtype": "cyclopsShot"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 1,
 				"addInfo": {
@@ -4441,7 +4441,7 @@
 				"type": "MIND_IMMUNITY"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 1,
 				"addInfo": {
@@ -4668,7 +4668,7 @@
 				"type": "MIND_IMMUNITY"
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 2,
 				"addInfo": {
@@ -4917,7 +4917,7 @@
 				]
 			},
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {
@@ -5146,7 +5146,7 @@
 				"type": "NON_LIVING"
 			},
 			"reform": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "rebirth",
 				"val": 40,
 				"addInfo": {
@@ -6196,7 +6196,7 @@
 				"val": 1
 			},
 			"heal": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomMend",
 				"val": 4,
 				"addInfo": {},
@@ -7497,7 +7497,7 @@
 				"subtype": "fire"
 			},
 			"scorch": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
@@ -8349,7 +8349,7 @@
 				"hidden": true
 			},
 			"bigMark": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomBigMark",
 				"val": 30,
 				"description": "{Giant Slayer}\n+30% dmg vs 2-hex units.\nIgnores Jousting bonus.",
@@ -9362,7 +9362,7 @@
 				"hidden": true
 			},
 			"heroAttackDamage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "ballistaDamage",
 				"val": 5
 			}
@@ -9875,7 +9875,7 @@
 		"aiValue": 189,
 		"abilities": {
 			"aspect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAspect",
 				"val": 3,
 				"addInfo": {

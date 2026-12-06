@@ -2,7 +2,7 @@
 -- This combat event is given by the spell's timed effect to own units present at casting; the budget (AOM_RETURN) is written by spells/aomReturn.lua.
 -- Settled once per side per round, like aomFavor.lua: every unit counts its own rounds (AOM_RETURN_SEEN),
 -- the first unit of a side that finds "own round count > settled round (AOM_RETURN_TICK)" does the landing.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("lib/aomReturnLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
