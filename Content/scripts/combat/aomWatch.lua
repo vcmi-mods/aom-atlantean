@@ -1,7 +1,7 @@
 -- Stargazing (commander Chief Oracle): the seer stands still and sees ever farther.
 -- At round start, if the Chief Oracle did not move last round it gains a stack (capped at addInfo.max), otherwise stacks reset;
 -- each stack gives all own shooters (Mirror Tower included) +val% ranged damage this round. Stacks are on the Chief Oracle (AOM_WATCH, visible), last round's hex in AOM_WATCH_POS (hex + 1, hidden).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

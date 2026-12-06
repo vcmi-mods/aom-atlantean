@@ -17,7 +17,7 @@
 --     Patron Temple (town building, hidden AOM_SEASON_TEMPLE on defending troops): in sieges the rotation also starts at the defending hero's patron aspect.
 --     Titan Legacy (AOM_RELIC): ascendant damage another +10%, all three aspects ascendant in the first round.
 --     Synergies: Tactics (AOM_SEASON_SPD) ascendant Speed another +1; Leadership (AOM_SEASON_MORALE) ascendant troops +1 Morale.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

@@ -1,6 +1,6 @@
 -- Charged Strike (Nereids): charges up every `every` rounds; the next melee attack after charging deals +val% damage.
 -- Counting uses the hidden AOM_CHARGE_COUNT; when charged, the visible AOM_CHARGE_READY and a damage bonus of the same duration are added (they end after the unit's own attack).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

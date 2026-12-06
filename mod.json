@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.71",
+	"version": "0.0.72",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-atlantean",
 	"modType": "Expansion",
@@ -38,6 +38,10 @@
 		"0.0.71": [
 			"The age bonuses (Classical, Heroic, Mythic and Wonder Age) now show their name in bonus lists",
 			"Mage Guild level 4 is animated on the town screen; Mage Guild level 5 animation redrawn"
+		],
+		"0.0.72": [
+			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI",
+			"Chinese name of the Promethean changed"
 		]
 	},
 	"creatures": [

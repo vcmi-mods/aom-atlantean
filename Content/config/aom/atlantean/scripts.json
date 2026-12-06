@@ -1,6 +1,6 @@
 {
 	"aomAspect": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAspect",
 		"patches": [],
 		"priority": 10,
@@ -28,7 +28,7 @@
 		"description": "{Three Aspects}\nSky, Time and Earth take\nturns; mortals ride them."
 	},
 	"aomMend": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomMend",
 		"patches": [],
 		"priority": 0,
@@ -47,7 +47,7 @@
 		"description": "{Heal}\nHeals adjacent allies\n${val} HP each round."
 	},
 	"aomCharge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomCharge",
 		"patches": [],
 		"priority": 0,
@@ -63,7 +63,7 @@
 		"description": "{Charged Strike}\nEvery ${every} rounds: next\nmelee hit deals +${val}%."
 	},
 	"aomFavor": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomFavor",
 		"patches": [],
 		"priority": 0,
@@ -178,7 +178,7 @@
 		}
 	},
 	"aomBigMark": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomBigMark",
 		"patches": [],
 		"priority": 0,
@@ -208,7 +208,7 @@
 		}
 	},
 	"aomFocus": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomFocus",
 		"patches": [],
 		"priority": 0,
@@ -224,7 +224,7 @@
 		"description": "{Focus}\nSame target: +${val}% dmg\nper hit, max ${max} stacks."
 	},
 	"aomWatch": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomWatch",
 		"patches": [],
 		"priority": 0,
@@ -240,7 +240,7 @@
 		"description": "{Stargazing}\nStill: allied shooters\n+${val}%/round, max ${max}."
 	},
 	"aomPray": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomPray",
 		"patches": [],
 		"priority": 0,
@@ -252,7 +252,7 @@
 		"description": "{Prayer to the Gods}\nHero: +${val} Favor/round.\nNo Favor: Morale +1."
 	},
 	"aomReturn": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomReturn",
 		"patches": [],
 		"priority": 0,

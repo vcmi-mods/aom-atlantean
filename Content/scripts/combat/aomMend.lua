@@ -4,7 +4,7 @@
 --   mechanicalOnly  repairs non-living units only (Automaton Warriors)
 --   resurrect       leftover healing revives dead units (Green-Plume Seers)
 --   look            visuals: Atlantean by default; "norse" uses the Norse Valkyrie ones (kind 4 heal, 5 heal with resurrection)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

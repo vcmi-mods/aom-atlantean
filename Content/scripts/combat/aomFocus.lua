@@ -2,7 +2,7 @@
 -- No bonus the first time a target is hit; each consecutive hit on it adds +val% damage (capped at addInfo.max stacks); switching targets starts over.
 -- Stored on the tower: AOM_FOCUS stacks (visible), AOM_FOCUS_ID id of the current target + 1 (hidden).
 -- The bonus is added right before the attack depending on whether it is the same target (untilOwnAttack), so the hit that switches targets gets none of the old stacks.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

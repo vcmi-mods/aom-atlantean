@@ -1,5 +1,5 @@
 -- Favor: a hero specialty style shared by all Age of Mythology towns (Atlantean version).
--- Set up as a COMBAT_EVENT_TRIGGER in the hero specialty (inherited by the whole army), addInfo:
+-- Set up as a BATTLE_EVENT_TRIGGER in the hero specialty (inherited by the whole army), addInfo:
 --   creatures  the hero's specialty creatures (identifiers of every form)
 --   patron     minor god (for the 6-point minor blessing), optional
 --   god        major god of the hero class: "kronos", "oranos", "gaia" (for the 10-point god power)
@@ -17,7 +17,7 @@
 --   3 points  Divinity: specialty creatures ignore 15% of the target's Defense for 2 rounds
 --   6 points  minor blessing: by patron (e.g. Leto: specialty creatures repaired to full health)
 --   10 points god power: by god (Kronos: +1 Time Lag on every enemy; Gaia: Lush Ground under all own troops; Oranos: shockwave)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
