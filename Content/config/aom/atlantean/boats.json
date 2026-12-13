@@ -2,6 +2,7 @@
 	"core:boat": {
 		"types": {
 			"boatAomAtlantean": {
+				"name": "Bireme",
 				"actualAnimation": "aom/atl/boat/aomAtlBoat.def",
 				"overlayAnimation": "ABM01_.def",
 				"flagAnimations": [

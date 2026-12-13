@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.72",
+	"version": "0.0.73",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-atlantean",
 	"modType": "Expansion",
@@ -42,6 +42,10 @@
 		"0.0.72": [
 			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI",
 			"Chinese name of the Promethean changed"
+		],
+		"0.0.73": [
+			"The Atlantean ship is now called the Bireme",
+			"The war machine bonuses for the Cheiroballista now also apply to its upgraded form"
 		]
 	},
 	"creatures": [
