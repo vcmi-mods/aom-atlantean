@@ -526,6 +526,7 @@
 	"heroClass.aom-atlantean.aomGaiaPriest.name": "大地祭司",
 	"heroClass.aom-atlantean.aomKronosLord.name": "时序领主",
 	"heroClass.aom-atlantean.aomOranosHerald.name": "天穹使者",
+	"mapObject.aom-atlantean.boat.boatAomAtlantean.name": "双列桨战船",
 	"mapObject.aom-atlantean.creatureBank.aomAtlRift.name": "冥界裂口",
 	"mapObject.aom-atlantean.creatureBank.aomAtlRift.onGuarded": "地面裂开了一道口子，熔岩的红光里有东西在爬动。这是一处通往冥界的裂口，守在里面的怪物不会让人白白拿走它们的东西。你要下去吗？",
 	"mapObject.aom-atlantean.creatureBank.aomAtlRift.onVisited": "裂口里只剩下冷却的岩石和怪物的残骸，已经有人来过了。",

@@ -17,7 +17,8 @@
 					"limiters": [
 						{
 							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "aomCheiroballista"
+							"creature": "aomCheiroballista",
+							"includeUpgrades" : true
 						}
 					],
 					"valueType": "BASE_NUMBER"
@@ -32,7 +33,8 @@
 					"limiters": [
 						{
 							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "aomCheiroballista"
+							"creature": "aomCheiroballista",
+							"includeUpgrades" : true
 						}
 					],
 					"valueType": "AT_MOST",
