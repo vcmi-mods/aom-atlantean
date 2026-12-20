@@ -35,7 +35,9 @@ function Script:tick(server, battle, unit)
 		valueType = ENUM.BonusValueType.additiveValue, duration = ENUM.BonusDuration.untilOwnAttack, sourceType = ENUM.BonusSource.other, hidden = true }, false)
 	server:addUnitBonus(battle, unit, { type = READY, val = self.val or 200, valueType = ENUM.BonusValueType.baseNumber,
 		duration = ENUM.BonusDuration.untilOwnAttack, sourceType = ENUM.BonusSource.other }, false)
-	showAnim(server, battle, { { unit = unit } }, "C01SPW0", "PRAYER", 1.0, true) server:refreshBattleUnits(battle)
+	showAnim(server, battle, { { unit = unit } }, "C01SPW0", "PRAYER", 1.0, true)
+	if server.describeChanges and not server:describeChanges() then return end      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+	server:refreshBattleUnits(battle)
 	server:appendLog(battle, {
 		append         = { "core.bonus." .. READY .. ".description.900001" },
 		replaceStrings = { unit:getCreature():getNameTextID(unit:getCount()) },

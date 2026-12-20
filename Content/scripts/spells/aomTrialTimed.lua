@@ -13,7 +13,7 @@ function Script:apply(mechanics, server, target)
 	local battle, side = mechanics:getBattle(), mechanics:getCasterSide()
 	for _, dest in ipairs(target) do
 		local u = dest.unit
-		if u and u:isAlive() and u:getSide() ~= side and not u:isShooter() and not u:hasBonuses({ type = "FLYING" }) then
+		if u and u:isAlive() and u:getSide() ~= side and not u:canShoot() and u:isMeleeAttacker() and not u:hasBonuses({ type = "FLYING" }) then      -- 2026-12-13 (QA14): ground melee (shooters without ammo count, war machines do not)
 			P.damage(server, battle, u, u:getAvailableHealth() * (self.trialRatio or 0.04))
 		end
 	end

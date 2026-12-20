@@ -46,7 +46,7 @@ function Script:onRoundStart(server, battle, unit, other)
 			valueType = ENUM.BonusValueType.additiveValue, duration = ENUM.BonusDuration.nTurns, turns = 1, sourceType = ENUM.BonusSource.other,
 			stacking = "aomWatch", hidden = true }, false)
 	end
-	server:refreshBattleUnits(battle)
+	if not server.describeChanges or server:describeChanges() then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): no refresh during AI simulation
 end
 
 return Script

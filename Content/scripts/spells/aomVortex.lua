@@ -69,8 +69,8 @@ function Script:apply(mechanics, server, target)
 		local gain = 0
 		for i = 1, math.min(n, #units) do
 			local u = units[i]
-			if u:isShooter() then return end
-			if P.unitsDistance(u, near) - 1 > u:getBonusesValue({ type = "STACKS_SPEED" }) then
+			if u:canShoot() then return end      -- 2026-12-13 (QA14): only shooters that still have ammo count (those without ammo fight in melee)
+			if P.unitsDistance(u, near) - 1 > u:getMovementRange() then      -- 2026-12-13 (QA14): hexes the unit can actually move this round
 				gain = gain + P.attackEstimate(u, near, 100, false) * 0.6
 			end
 		end

@@ -33,6 +33,10 @@ local function showAnim(server, ...)
 	if not real(server) then return end
 	server:showBattleAnimation(...)
 end
+-- 2026-12-13 (QA14): the display refresh also happens only in the real battle (favor is settled at the start of the round; no refresh during AI simulation)
+local function refresh(server, battle)
+	if real(server) then server:refreshBattleUnits(battle) end
+end
 local function isSiege(u) return u:hasBonuses({ type = "SIEGE_WEAPON" }) end
 
 local function setValue(server, battle, unit, bonusType, value, hidden)
@@ -123,20 +127,20 @@ function Script:grant(server, battle, units, tier, favor)
 				duration = ENUM.BonusDuration.nTurns, turns = 2, sourceType = ENUM.BonusSource.other
 			}, false)
 		end
-		showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) server:refreshBattleUnits(battle)
+		showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) refresh(server, battle)
 	elseif tier == 2 then
 		if self.patron == "leto" then
 			for _, u in ipairs(favored) do
 				local missing = u:getMaxHealth() - u:getFirstHPleft()
 				if missing > 0 then server:healUnit(battle, u, missing, ENUM.HealLevel.heal, ENUM.HealPower.permanent) end
 			end
-			showAnim(server, battle, targets, "C06SPW", "CURE", 1.0, true) server:refreshBattleUnits(battle)
+			showAnim(server, battle, targets, "C06SPW", "CURE", 1.0, true) refresh(server, battle)
 		elseif self.patron == "atlas" then          -- Titan's Burden: -50% damage taken this round
 			for _, u in ipairs(favored) do buff(server, battle, u, { type = "GENERAL_DAMAGE_REDUCTION", subtype = "damageTypeAll", val = 50, duration = ENUM.BonusDuration.nTurns, turns = 1, hidden = true }) end
-			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) server:refreshBattleUnits(battle)
+			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) refresh(server, battle)
 		elseif self.patron == "krios" then          -- Star Guide: one extra attack this round
 			for _, u in ipairs(favored) do buff(server, battle, u, { type = "ADDITIONAL_ATTACK", val = 1, duration = ENUM.BonusDuration.nTurns, turns = 1, hidden = true }) end
-			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) server:refreshBattleUnits(battle)
+			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) refresh(server, battle)
 		elseif self.patron == "hyperion" then       -- Radiance: charge filled at once (the same two bonuses aomCharge.lua adds when charged)
 			for _, u in ipairs(favored) do
 				if not u:hasBonuses({ type = "AOM_CHARGE_READY" }) then
@@ -144,10 +148,10 @@ function Script:grant(server, battle, units, tier, favor)
 					buff(server, battle, u, { type = "AOM_CHARGE_READY", val = 200, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.untilOwnAttack })
 				end
 			end
-			showAnim(server, battle, targets, FAVOR_FX, "PRAYER", 1.0, true) server:refreshBattleUnits(battle)
+			showAnim(server, battle, targets, FAVOR_FX, "PRAYER", 1.0, true) refresh(server, battle)
 		elseif self.patron == "helios" then         -- Blazing Sun: +25% damage for 2 rounds
 			for _, u in ipairs(favored) do buff(server, battle, u, { type = "PERCENTAGE_DAMAGE_BOOST", subtype = "damageTypeAll", val = 25, duration = ENUM.BonusDuration.nTurns, turns = 2, hidden = true }) end
-			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) server:refreshBattleUnits(battle)
+			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) refresh(server, battle)
 		elseif self.patron == "oceanus" then        -- Tide: all own living troops regain 20% health
 			local healed = {}
 			for _, u in ipairs(units) do
@@ -158,13 +162,13 @@ function Script:grant(server, battle, units, tier, favor)
 				end
 			end
 			if #healed > 0 then showAnim(server, battle, healed, "C06SPW", "CURE", 1.0, true) end
-			server:refreshBattleUnits(battle)
+			refresh(server, battle)
 		elseif self.patron == "kastor" then         -- Heroic Will: +4 Attack and Defense for 2 rounds
 			for _, u in ipairs(favored) do
 				buff(server, battle, u, { type = "PRIMARY_SKILL", subtype = "attack", val = 4, duration = ENUM.BonusDuration.nTurns, turns = 2, hidden = true })
 				buff(server, battle, u, { type = "PRIMARY_SKILL", subtype = "defence", val = 4, duration = ENUM.BonusDuration.nTurns, turns = 2, hidden = true })
 			end
-			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) server:refreshBattleUnits(battle)
+			showAnim(server, battle, targets, FAVOR_FX, "BLESS", 1.0, true) refresh(server, battle)
 		else
 			return
 		end
@@ -176,17 +180,17 @@ function Script:grant(server, battle, units, tier, favor)
 			for _, enemy in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() ~= side end)) do
 				Aspect.addLag(Aspect, server, battle, enemy)
 			end
-			server:refreshBattleUnits(battle)
+			refresh(server, battle)
 		elseif self.god == "gaia" then
 			for _, own in ipairs(units) do
 				Aspect.lush(Aspect, server, battle, own)
 			end
-			server:refreshBattleUnits(battle)
+			refresh(server, battle)
 		elseif self.god == "oranos" then            -- Shockwave: all enemies -2 Speed for 2 rounds [town_design2]
 			for _, enemy in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() ~= side end)) do
 				buff(server, battle, enemy, { type = "STACKS_SPEED", val = -2, duration = ENUM.BonusDuration.nTurns, turns = 2 })
 			end
-			server:refreshBattleUnits(battle)
+			refresh(server, battle)
 		else
 			return
 		end
