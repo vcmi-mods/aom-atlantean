@@ -44,7 +44,9 @@ function P.immune(u, o)
 	if u:isInvincible() then return true end
 	if o.spell then
 		local short = string.gsub(o.spell, "^.*:", "")
-		if u:hasBonuses({ type = "SPELL_IMMUNITY", subtype = short }) then return true end
+		-- 2026-12-13 (audit HM-011): the short ID is not always a registered spell name (with a different mod prefix it is not found), so the query is wrapped in pcall too
+		local okShort, rShort = pcall(function() return u:hasBonuses({ type = "SPELL_IMMUNITY", subtype = short }) end)
+		if okShort and rShort then return true end
 		local ok, r = pcall(function() return u:hasBonuses({ type = "SPELL_IMMUNITY", subtype = o.spell }) end)
 		if ok and r then return true end
 	end
@@ -68,8 +70,10 @@ function P.damage(server, battle, t, hp, o)
 	hp = math.floor(hp or 0)
 	if t == nil or not t:isAlive() or t:isGhost() or hp < 1 or P.immune(t, o) then return 0 end
 	hp = math.min(hp, t:getAvailableHealth())
-	server:damageUnit(battle, t, hp)
-	return hp
+	-- 2026-12-13 (QA14): return the damage actually dealt by damageUnit
+	local dealt = server:damageUnit(battle, t, hp)
+	if type(dealt) ~= "number" then dealt = hp end
+	return dealt
 end
 
 --- proxy buff for own side (F5): add a native bonus and let the engine value it. d is the bonus description; source defaults to other, hidden
@@ -141,7 +145,7 @@ end
 
 --- shooter (with ammo)
 function P.shooter(u)
-	return u:isShooter()
+	return u:canShoot() -- 2026-12-13 (QA14): isShooter ignores ammo
 end
 
 --- nearest enemy of unit
@@ -157,7 +161,7 @@ end
 --- total value of a side (sum of unit value x count)
 function P.armyValue(battle, pred)
 	local total = 0
-	for _, u in ipairs(battle:getUnitsIf(function(x) return x:isAlive() and not x:isTurret() and pred(x) end)) do
+	for _, u in ipairs(battle:getUnitsIf(function(x) return x:isAlive() and not x:isGhost() and not x:isTurret() and pred(x) end)) do
 		total = total + P.value(u) * u:getCount()
 	end
 	return total
@@ -181,7 +185,9 @@ end
 function P.creditSide(server, battle, side, value)
 	if value == nil or value <= 0 then return 0 end
 	local best = nil
-	for _, u in ipairs(battle:getUnitsIf(function(x) return x:isAlive() and not x:isGhost() and not x:isTurret() and x:getSide() ~= side end)) do
+	-- 2026-12-13 (QA14): skip invincible units and units with less than 2 health (half of it would be 0 and nothing would be recorded)
+	for _, u in ipairs(battle:getUnitsIf(function(x) return x:isAlive() and not x:isGhost() and not x:isTurret() and x:getSide() ~= side
+			and not x:isInvincible() and x:getAvailableHealth() >= 2 end)) do
 		if best == nil or u:getAvailableHealth() > best:getAvailableHealth() then best = u end
 	end
 	if best == nil then return 0 end
@@ -192,7 +198,9 @@ end
 function P.credit(server, battle, actor, value)
 	if value == nil or value <= 0 then return 0 end
 	local best = nil
-	for _, u in ipairs(battle:getUnitsIf(function(x) return P.hostile(battle, actor, x) end)) do
+	-- 2026-12-13 (QA14): skip invincible units and units with less than 2 health
+	for _, u in ipairs(battle:getUnitsIf(function(x) return P.hostile(battle, actor, x)
+			and not x:isInvincible() and x:getAvailableHealth() >= 2 end)) do
 		if best == nil or u:getAvailableHealth() > best:getAvailableHealth() then best = u end
 	end
 	if best == nil then return 0 end
@@ -203,20 +211,21 @@ end
 function P.capWeak(hp, battle, caster, t)
 	local e = P.nearestHostile(battle, caster)
 	if e == nil then return hp end
-	local atk = P.attackEstimate(caster, e, 100, caster:isShooter())
+	local atk = P.attackEstimate(caster, e, 100, caster:canShoot()) -- 2026-12-13 (QA14): no ammo counts as melee
 	local capHp = P.hpOf(atk / e:getMaxHealth() * P.value(e), t) * 0.8
 	return math.min(hp, capHp)
 end
 
 --- sum of expected damage to unit from enemies that can reach it this round (all shooters; melee if distance - 1 <= speed)
+--- 2026-12-13 (QA14): shooters are judged by ammo (canShoot), movement uses getMovementRange (slow, bind and so on included), units that cannot fight in melee (war machines and the like) are not melee threats
 function P.threat(battle, unit)
 	local total = 0
 	for _, e in ipairs(battle:getUnitsIf(function(x) return P.hostile(battle, unit, x) end)) do
-		local ok, speed = pcall(function() return e:getBonusesValue({ type = "STACKS_SPEED" }) end)
+		local ok, speed = pcall(function() return e:getMovementRange() end)
 		if not ok or type(speed) ~= "number" then speed = 0 end
-		if e:isShooter() then
+		if e:canShoot() then
 			total = total + P.attackEstimate(e, unit, 100, true)
-		elseif P.unitsDistance(e, unit) - 1 <= speed then
+		elseif e:isMeleeAttacker() and P.unitsDistance(e, unit) - 1 <= speed then
 			total = total + P.attackEstimate(e, unit, 100, false)
 		end
 	end

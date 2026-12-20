@@ -178,7 +178,9 @@ function Script:extraAttack(server, battle, unit)
 	add(server, battle, unit, { type = USED, val = 1, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, hidden = true })
 	add(server, battle, unit, { type = "ADDITIONAL_ATTACK", val = 1, duration = turn, turns = 1, hidden = true })
 	add(server, battle, unit, { type = SURGE, val = 1, valueType = ENUM.BonusValueType.baseNumber, duration = turn, turns = 1 })
-	server:appendLog(battle, { append = { "core.bonus." .. SURGE .. ".description.900001" }, replaceStrings = { unit:getCreature():getNameTextID(unit:getCount()) }, replaceNumbers = { 1 } })
+	if not server.describeChanges or server:describeChanges() then      -- 2026-12-13 (QA14): no battle log during AI simulation
+		server:appendLog(battle, { append = { "core.bonus." .. SURGE .. ".description.900001" }, replaceStrings = { unit:getCreature():getNameTextID(unit:getCount()) }, replaceNumbers = { 1 } })
+	end
 end
 
 --- Aspect rotation
@@ -261,7 +263,7 @@ function Script:season(server, battle, unit, round)
 			end
 			showAnim(server, battle, shown, animation, "", 1.0, true)
 			if cmd > 0 then showAnim(server, battle, shown, FX.seasonCmd, "", 1.0, true) end      -- Triune Order: an extra time light pillar when ascendant
-			server:refreshBattleUnits(battle)
+			if not server.describeChanges or server:describeChanges() then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): no refresh during AI simulation
 		end
 	end
 end

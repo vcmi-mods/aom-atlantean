@@ -49,17 +49,17 @@ end
 
 function Script:wall(mechanics, server, battle, side, hex)
 	if hex == nil or not hex:isValid() then return end
-	local shooters = own(battle, side, function(u) return u:isShooter() and not u:hasBonuses({ type = "SIEGE_WEAPON" }) end)
+	local shooters = own(battle, side, function(u) return u:canShoot() and not u:hasBonuses({ type = "SIEGE_WEAPON" }) end)      -- 2026-12-13 (QA14): able to shoot now (has ammo)
 	if #shooters == 0 then return end
 	local radius = self.radius or 2
 	-- don't cast if own units must pass here too (melee, ground, right next to it)
-	if #own(battle, side, function(u) return not u:isShooter() and walker(u) and P.unitDistance(u, hex) <= radius end) > 0 then return end
+	if #own(battle, side, function(u) return not u:canShoot() and walker(u) and P.unitDistance(u, hex) <= radius end) > 0 then return end      -- 2026-12-13 (QA14): shooters without ammo have to walk over too
 	-- which side our shooters are on: the obstacle should fall between enemies and shooters
 	local sx = 0
 	for _, u in ipairs(shooters) do sx = sx + u:getPosition():getX() end
 	sx = sx / #shooters
 	local list = foes(battle, side, function(u)
-		if u:isShooter() or not walker(u) then return false end
+		if u:canShoot() or not walker(u) or not u:isMeleeAttacker() then return false end      -- 2026-12-13 (QA14): only units that will walk over and fight in melee count
 		local d = P.unitDistance(u, hex)
 		if d < 1 or d > radius then return false end
 		local ex, hx = u:getPosition():getX(), hex:getX()
@@ -76,7 +76,7 @@ function Script:trap(mechanics, server, battle, side)
 	if not ok or bite == nil then return end
 	local raw = bite:getBasePower() * mechanics:getEffectPower() + bite:getLevelPower(mechanics:getEffectLevel())
 	local hp = raw * (self.factor or 0.5)
-	local list = foes(battle, side, function(u) return walker(u) and not u:isShooter() end)
+	local list = foes(battle, side, function(u) return walker(u) and not u:canShoot() end)      -- 2026-12-13 (QA14): shooters without ammo also move
 	table.sort(list, function(a, b) return a:getAvailableHealth() > b:getAvailableHealth() end)
 	for i = 1, math.min(self.max or 2, #list) do
 		P.damage(server, battle, list[i], hp)
