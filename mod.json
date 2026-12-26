@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.74",
+	"version": "0.0.75",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-atlantean",
 	"modType": "Expansion",
@@ -50,6 +50,11 @@
 		"0.0.74": [
 			"Battle scripts: damage, healing and counters now use the amounts actually dealt or restored; nothing is shown or logged while the AI simulates; shooters without ammo count as melee units",
 			"The town hall background is a palette image again (fixes a blue strip in the lower left corner)"
+		],
+		"0.0.75": [
+			"Adventure map towns redrawn: the hard base plate is gone; towns now sit on original-style earth mounds with a short road and two player-coloured flags at the gate (a third flag on the capitol)",
+			"Battle creatures now come with ready-made outline images, so the selection outline follows the body and no longer traces the shadow baked into the sprite",
+			"The small town in the creature backgrounds of the town screen now shows the new map town"
 		]
 	},
 	"creatures": [
