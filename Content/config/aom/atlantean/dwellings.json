@@ -1,4 +1,123 @@
 {
+	// Dwellings with several creatures belong here, so that every one of them can be recruited; the entries of the same name under Common only serve old saves
+	"core:creatureGeneratorSpecial": {
+		"types": {
+			"aomAtlCavalryYard": {
+				"name": "Cavalry Yard",
+				"creatures": [
+					[
+						"aomTurma"
+					],
+					[
+						"aomContarius"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-atlantean/aomAtlCavalryYard",
+				"sounds": {
+					"ambient": [
+						"LOOPHORS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/atl/map/aomAtlCavalryYard.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomAtlClayWorks": {
+				"name": "Clay Works",
+				"creatures": [
+					[
+						"aomPrometheanOffspring"
+					],
+					[
+						"aomPromethean"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-atlantean/aomAtlClayWorks",
+				"sounds": {
+					"ambient": [
+						"LOOPEART"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/atl/map/aomAtlClayWorks.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomAtlNymphGrove": {
+				"name": "Nymph Grove",
+				"creatures": [
+					[
+						"aomSatyr"
+					],
+					[
+						"aomDryad"
+					],
+					[
+						"aomLampades"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-atlantean/aomAtlNymphGrove",
+				"sounds": {
+					"ambient": [
+						"LOOPELF"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/atl/map/aomAtlNymphGrove.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			}
+		}
+	},
 	"core:creatureGeneratorCommon": {
 		"types": {
 			"aomAtlDwell1": {
@@ -233,6 +352,7 @@
 				}
 			},
 			"aomAtlClayWorks": {
+				"rmg": {"value": 999999999, "rarity": 1},
 				"name": "Clay Works",
 				"creatures": [
 					[
@@ -270,6 +390,7 @@
 				"bannedForRandomDwelling": true
 			},
 			"aomAtlNymphGrove": {
+				"rmg": {"value": 999999999, "rarity": 1},
 				"name": "Nymph Grove",
 				"creatures": [
 					[
@@ -310,6 +431,7 @@
 				"bannedForRandomDwelling": true
 			},
 			"aomAtlCavalryYard": {
+				"rmg": {"value": 999999999, "rarity": 1},
 				"name": "Cavalry Yard",
 				"creatures": [
 					[
