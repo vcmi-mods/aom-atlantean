@@ -2,6 +2,10 @@
 
 **神话时代：大西洲** — the Atlanteans of *Age of Mythology: Retold* turned into the town of Atlantis for [VCMI](https://vcmi.eu).
 
+![Town](screenshots/01-town.png)
+
+![Creatures and their upgrades](screenshots/03-creatures-high.png)
+
 ## Contents
 
 - 43 creatures: seven town levels, each with a base form and two alternative upgrades that can be converted into each other in town, plus out-of-town units with their own map dwellings
