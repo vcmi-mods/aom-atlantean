@@ -20,7 +20,7 @@
 	"AOM_LUSH": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Lush}\nThis round: heals 10%, +2\nDefense, no Time Lag.",
+		"description": "{Lush}\nThis round: heals 10% (no\nresurrection), +2 Defense,\nno Time Lag.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/lush.png"
 		}

@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.76",
+	"version": "0.0.77",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-atlantean",
 	"modType": "Expansion",
@@ -60,6 +60,11 @@
 			"Wandering dwellings that hold several creatures now offer every one of them for recruitment; dwellings already placed on saved maps keep working",
 			"The computer's damage estimates follow the engine's higher limit on the attack and defence difference",
 			"Images use 256-colour palettes, so the download is much smaller; the game looks the same"
+		],
+		"0.0.77": [
+			"Cleaner hit and death animations for the town's creatures",
+			"Texts now say which healing effects do not resurrect fallen creatures (Lush Ground, Tidal Surge, the Titan Cycle)",
+			"The wiki page matches the current rules, in English and Chinese"
 		]
 	},
 	"creatures": [

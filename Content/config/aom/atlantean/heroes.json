@@ -1557,7 +1557,7 @@
 			"specialty": {
 				"name": "Mother Earth",
 				"tooltip": "Mother Earth",
-				"description": "In rounds of the Titan Cycle when Earth is ascendant, all Aspect troops under the hero get +2 Defense and recover 5% of their Hit Points. Cure is cast with increased effect, based on the hero's level.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "In rounds of the Titan Cycle when Earth is ascendant, all Aspect troops under the hero get +2 Defense and recover 5% of their Hit Points (no resurrection). Cure is cast with increased effect, based on the hero's level.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -1652,7 +1652,7 @@
 			"specialty": {
 				"name": "Favor: Caladrias",
 				"tooltip": "Favor: Caladrias",
-				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Caladrias gain Divinity for 2 rounds.\n{4 Favor}: Tidal Surge: all friendly living troops recover 20% of their Hit Points.\n{7 Favor}: Lush Ground grows under all friendly troops.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Caladrias gain Divinity for 2 rounds.\n{4 Favor}: Tidal Surge: all friendly living troops recover 20% of their Hit Points (no resurrection).\n{7 Favor}: Lush Ground grows under all friendly troops.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -1763,7 +1763,7 @@
 			"specialty": {
 				"name": "Scouting",
 				"tooltip": "Special Bonus: scouting radius grows with level",
-				"description": "Scouting radius grows with level: +1 at level 2, +2 at level 8, +3 at level 14, then another +1 about every 6-7 levels.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Scouting radius grows with level: +1 at level 2, +2 at level 8, +3 at level 14, then another +1 about every 6-7 levels.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -1862,7 +1862,7 @@
 			"specialty": {
 				"name": "Tartarian Gate",
 				"tooltip": "Tartarian Gate",
-				"description": "Starts with Tartarian Gate, and its damage and summoned amount are increased by 50% (instead of the +25% from Affinity). Receives a 5% per level bonus to the Sorcery skill percentage.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Starts with Tartarian Gate, and its damage and summoned amount are increased by 50% (instead of the +25% from Affinity). Receives a 5% per level bonus to the Sorcery skill percentage.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -1953,7 +1953,7 @@
 			"specialty": {
 				"name": "Favor: Murmillos",
 				"tooltip": "Favor: Murmillos",
-				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Murmillos gain Divinity for 2 rounds.\n{4 Favor}: Hero's Will: Murmillos get +4 Attack and +4 Defense for 2 rounds.\n{7 Favor}: Lush Ground grows under all friendly troops.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Murmillos gain Divinity for 2 rounds.\n{4 Favor}: Hero's Will: Murmillos get +4 Attack and +4 Defense for 2 rounds.\n{7 Favor}: Lush Ground grows under all friendly troops.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -2065,7 +2065,7 @@
 			"specialty": {
 				"name": "+350 Gold",
 				"tooltip": "Resource Bonus: +350 Gold per day",
-				"description": "Gives the kingdom an extra 350 gold each day.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Gives the kingdom an extra 350 gold each day.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -2160,7 +2160,7 @@
 			"specialty": {
 				"name": "Mysticism",
 				"tooltip": "Skill Bonus: Mysticism",
-				"description": "Receives a 5% per level bonus to the Mysticism skill percentage.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Receives a 5% per level bonus to the Mysticism skill percentage.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -2250,7 +2250,7 @@
 			"specialty": {
 				"name": "Intelligence",
 				"tooltip": "Skill Bonus: Intelligence",
-				"description": "Receives a 5% per level bonus to the Intelligence skill percentage.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round.\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Receives a 5% per level bonus to the Intelligence skill percentage.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
