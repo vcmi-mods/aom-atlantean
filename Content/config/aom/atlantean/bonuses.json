@@ -9,7 +9,7 @@
 	"AOM_SURGE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Surge}\nOne extra attack\nthis round.",
+		"description": "{Surge}\nOne extra attack this round.",
 		"valueDescriptions": {
 			"900001": "%s surges forward: %d extra attack(s) this round."
 		},
@@ -20,7 +20,7 @@
 	"AOM_LUSH": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Lush}\nThis round: heals 10% (no\nresurrection), +2 Defense,\nno Time Lag.",
+		"description": "{Lush}\nHeals 10% of its health, increases Defense by 2 and is immune to Time Lag this round.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/lush.png"
 		}
@@ -28,7 +28,7 @@
 	"AOM_MIRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Tangled Feet}\nOn enemy Lush Ground:\nSpeed -2 this round.",
+		"description": "{Tangled Feet}\nReduces Speed by 2 this round on enemy Lush Ground.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/mired.png"
 		}
@@ -81,7 +81,7 @@
 	"AOM_INSEASON": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Ascendant}\nIts Aspect is ascendant:\nfaster, damage +${val}%.",
+		"description": "{Ascendant}\nIts Aspect is ascendant. Increases Speed, and damage by ${val}%.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/season.png"
 		},
@@ -94,7 +94,7 @@
 	"AOM_SKYEYE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Sky Eye}\nAspect troops hit it with no\nrange/wall penalty, +1 Luck.",
+		"description": "{Sky Eye}\nAspect troops have no range or wall penalty against it and gain 1 luck.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/sky.png"
 		},
@@ -105,7 +105,7 @@
 	"AOM_TIMELAG": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Time Lag}\n${val}: -1 Speed per stack,\nTimelock at 3 stacks.",
+		"description": "{Time Lag}\nEach stack reduces Speed by 1. This unit has ${val}, and is timelocked at 3.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/time.png"
 		}
@@ -113,7 +113,7 @@
 	"AOM_FROZEN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Timelock}\nCannot act this round.\nThen 2 rounds no Time Lag.",
+		"description": "{Timelock}\nThis unit cannot act this round, then resists Time Lag for 2 rounds.",
 		"valueDescriptions": {
 			"900001": "%s reaches %d stacks of Time Lag and is Timelocked."
 		},
@@ -131,7 +131,7 @@
 	"AOM_CHARGE_READY": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Fully Charged}\nNext melee attack deals\n+${val}% damage.",
+		"description": "{Fully Charged}\nThe next melee attack deals ${val}% extra damage.",
 		"valueDescriptions": {
 			"900001": "%s is fully charged: the next hit deals +%d% damage."
 		},
@@ -142,7 +142,7 @@
 	"AOM_FAVOR": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Favor}\n${val} Favor now.\nBoons at 2, 4 and 7.",
+		"description": "{Favor}\nYou have ${val} Favor. Grants boons at 2, 4 and 7.",
 		"valueDescriptions": {
 			"900001": "%s gains Divinity: ignores 15% of target Defense for 2 rounds (Favor %d).",
 			"900021": "Leto grants %s her boon: fully repaired (Favor %d).",
@@ -164,7 +164,7 @@
 	"AOM_DIVINITY": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Divinity}\nAttacks ignore 15% of\nthe target's Defense.",
+		"description": "{Divinity}\nWhen attacking, ignores 15% of the defender's Defense skill.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/divinity.png"
 		}
@@ -190,7 +190,7 @@
 	"AOM_FOCUS": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Focus}\n${val} Focus stacks on\nthe same target.",
+		"description": "{Focus}\n${val} Focus stacks on the same target.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/focus.png"
 		},
@@ -204,7 +204,7 @@
 	"AOM_WATCH": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Stargazing}\nStill ${val} rounds: allied\nshooters hit harder.",
+		"description": "{Stargazing}\nHas not moved for ${val} rounds. Allied shooters deal extra damage.",
 		"graphics": {
 			"icon": "aom/atlantean/abicons/watch.png"
 		},
@@ -230,7 +230,7 @@
 	},
 	"AOM_RETURN": {
 		"hidden": true,
-		"description": "{Return to Atlantis}\nEach round a myth unit\ndrops in on this side.",
+		"description": "{Return to Atlantis}\nEach round a myth unit drops in on this side.",
 		"valueDescriptions": {
 			"1": "Return to Atlantis: %s drop from the sky (%d)."
 		}

@@ -25,7 +25,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Three Aspects}\nSky, Time and Earth take\nturns; mortals ride them."
+		"description": "{Three Aspects}\nSky, Time and Earth are ascendant in turn. Their creatures gain strength."
 	},
 	"aomMend": {
 		"implements": "battleEvent",
@@ -44,7 +44,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Heal}\nHeals adjacent allies\n${val} HP each round."
+		"description": "{Heal}\nHeals adjacent allies by ${val} hit points every round."
 	},
 	"aomCharge": {
 		"implements": "battleEvent",
@@ -60,7 +60,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Charged Strike}\nEvery ${every} rounds: next\nmelee hit deals +${val}%."
+		"description": "{Charged Strike}\nEvery ${every} rounds, the next melee attack deals ${val}% extra damage."
 	},
 	"aomFavor": {
 		"implements": "battleEvent",
@@ -85,7 +85,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Favor}\n+${val} Favor each round.\nBoons at 2, 4 and 7."
+		"description": "{Favor}\nGains ${val} Favor every round. Grants boons at 2, 4 and 7 Favor."
 	},
 	"aomEchoDamage": {
 		"implements": "spellEffect",
@@ -187,7 +187,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Giant Slayer}\n+${val}% damage to\n2-hex units."
+		"description": "{Giant Slayer}\nDeals ${val}% extra damage to 2-hex units."
 	},
 	"aomAiProxy": {
 		"implements": "spellEffect",
@@ -221,7 +221,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Focus}\nSame target: +${val}% dmg\nper hit, max ${max} stacks."
+		"description": "{Focus}\nEach attack on the same target grants +${val}% damage, up to ${max} times."
 	},
 	"aomWatch": {
 		"implements": "battleEvent",
@@ -237,7 +237,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Stargazing}\nStill: allied shooters\n+${val}%/round, max ${max}."
+		"description": "{Stargazing}\nEach round without moving grants allied shooters +${val}% damage, up to ${max} times."
 	},
 	"aomPray": {
 		"implements": "battleEvent",
@@ -249,7 +249,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Prayer to the Gods}\nHero: +${val} Favor/round.\nNo Favor: Morale +1."
+		"description": "{Prayer to the Gods}\nYour hero gains ${val} more Favor every round. Without Favor, increases morale by 1."
 	},
 	"aomReturn": {
 		"implements": "battleEvent",
@@ -260,7 +260,7 @@
 			"type": "object",
 			"additionalProperties": false
 		},
-		"description": "{Return to Atlantis}\nEach round a myth unit\ndrops in on this side."
+		"description": "{Return to Atlantis}\nEach round a myth unit drops in on this side."
 	},
 	"aomReturnCast": {
 		"implements": "spellEffect",

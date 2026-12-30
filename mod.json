@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.77",
+	"version": "0.0.78",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-atlantean",
 	"modType": "Expansion",
@@ -65,6 +65,9 @@
 			"Cleaner hit and death animations for the town's creatures",
 			"Texts now say which healing effects do not resurrect fallen creatures (Lush Ground, Tidal Surge, the Titan Cycle)",
 			"The wiki page matches the current rules, in English and Chinese"
+		],
+		"0.0.78": [
+			"Creature abilities, hero specialties and skills are described in the style of the original game: short full sentences instead of notes and symbols. No rules or numbers changed"
 		]
 	},
 	"creatures": [
