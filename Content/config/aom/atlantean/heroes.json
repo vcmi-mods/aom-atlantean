@@ -202,7 +202,7 @@
 			"specialty": {
 				"name": "+1 Crystal",
 				"tooltip": "Resource Bonus: +1 Crystal per day",
-				"description": "Gives the kingdom an extra 1 Crystal each day.\n\n{Patron God: Kronos}: Time Aspect troops under the hero Timelock their target at 2 stacks of Time Lag.\n{Affinity}: god powers of Kronos are stronger in the hero's hands; see each spell."
+				"description": "Adds 1 Crystal to the kingdom each day.\n\n{Patron God: Kronos}: Time Aspect troops under the hero Timelock their target at 2 stacks of Time Lag.\n{Affinity}: god powers of Kronos are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -918,7 +918,7 @@
 			"specialty": {
 				"name": "Favor: Nereids",
 				"tooltip": "Favor: Nereids",
-				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Nereids gain Divinity for 2 rounds.\n{4 Favor}: Radiance: Nereids are fully charged at once (next melee attack deals +200% damage).\n{7 Favor}: Shockwave: all enemy troops get -2 Speed for 2 rounds.\n\n{Patron God: Oranos}: Sky Eye marked by Sky Aspect troops under the hero lasts 3 rounds.\n{Affinity}: god powers of Oranos are stronger in the hero's hands; see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Nereids gain Divinity for 2 rounds.\n{4 Favor}: Radiance: Nereids are fully charged at once (next melee attack deals +200% damage).\n{7 Favor}: Shockwave: reduces the Speed of all enemies by 2 for 2 rounds.\n\n{Patron God: Oranos}: Sky Eye marked by Sky Aspect troops under the hero lasts 3 rounds.\n{Affinity}: god powers of Oranos are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -1021,7 +1021,7 @@
 			"specialty": {
 				"name": "Favor: Centimani",
 				"tooltip": "Favor: Centimani",
-				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Centimani gain Divinity for 2 rounds.\n{4 Favor}: Blazing Sun: Centimani deal +25% damage for 2 rounds.\n{7 Favor}: Shockwave: all enemy troops get -2 Speed for 2 rounds.\n\n{Patron God: Oranos}: Sky Eye marked by Sky Aspect troops under the hero lasts 3 rounds.\n{Affinity}: god powers of Oranos are stronger in the hero's hands; see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 Favor}: Centimani gain Divinity for 2 rounds.\n{4 Favor}: Blazing Sun: Centimani deal +25% damage for 2 rounds.\n{7 Favor}: Shockwave: reduces the Speed of all enemies by 2 for 2 rounds.\n\n{Patron God: Oranos}: Sky Eye marked by Sky Aspect troops under the hero lasts 3 rounds.\n{Affinity}: god powers of Oranos are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -1373,7 +1373,7 @@
 			"specialty": {
 				"name": "Turmae",
 				"tooltip": "Turmae",
-				"description": "Increases the Attack and Defense of Turmae and their upgrades by 20% for every 3 levels. They also get +1 Speed. Can convert Automaton Warriors and Turmae into each other at any time from the creature window (paying the price difference).\n\n{Patron God: Oranos}: Sky Eye marked by Sky Aspect troops under the hero lasts 3 rounds.\n{Affinity}: god powers of Oranos are stronger in the hero's hands; see each spell."
+				"description": "Increases the Speed of Turmae and their upgrades by 1, and their Attack and Defense skills by 20% for every 3 levels attained. Can convert Automaton Warriors and Turmae into each other at any time from the creature window (paying the price difference).\n\n{Patron God: Oranos}: Sky Eye marked by Sky Aspect troops under the hero lasts 3 rounds.\n{Affinity}: god powers of Oranos are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {
@@ -2065,7 +2065,7 @@
 			"specialty": {
 				"name": "+350 Gold",
 				"tooltip": "Resource Bonus: +350 Gold per day",
-				"description": "Gives the kingdom an extra 350 gold each day.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
+				"description": "Adds 350 gold to the kingdom each day.\n\n{Patron God: Gaia}: Lush Ground heals 15% per round (no resurrection).\n{Affinity}: god powers of Gaia are stronger in the hero's hands; see each spell."
 			}
 		},
 		"images": {

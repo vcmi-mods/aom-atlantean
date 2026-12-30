@@ -35,7 +35,7 @@
 					"aspect": "sky"
 				},
 				"icon": "aom/atlantean/abicons/sky.png",
-				"description": "{Sky Aspect}\nAttacks mark Sky Eye.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Sky Aspect}\nAttacks mark Sky Eye. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -264,7 +264,7 @@
 					"aspect": "time"
 				},
 				"icon": "aom/atlantean/abicons/time.png",
-				"description": "{Time Aspect}\nAttacks add Time Lag.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Time Aspect}\nAttacks add Time Lag. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -513,7 +513,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/lush.png",
-				"description": "{Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -743,7 +743,7 @@
 					"aspect": "man"
 				},
 				"icon": "aom/atlantean/abicons/surge.png",
-				"description": "{Mortal Aspect}\nDouble dmg vs Sky Eye.\nAdds 1 extra Time Lag."
+				"description": "{Mortal Aspect}\nDeals double damage to targets with Sky Eye and adds 1 extra Time Lag."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -819,7 +819,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/lush.png",
-				"description": "{Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -1090,7 +1090,7 @@
 					"aspect": "sky"
 				},
 				"icon": "aom/atlantean/abicons/sky.png",
-				"description": "{Sky Aspect}\nAttacks mark Sky Eye.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Sky Aspect}\nAttacks mark Sky Eye. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -1362,7 +1362,7 @@
 					"aspect": "time"
 				},
 				"icon": "aom/atlantean/abicons/time.png",
-				"description": "{Time Aspect}\nAttacks add Time Lag.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Time Aspect}\nAttacks add Time Lag. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -1637,7 +1637,7 @@
 					"aspect": "man"
 				},
 				"icon": "aom/atlantean/abicons/surge.png",
-				"description": "{Mortal Aspect}\nDouble dmg vs Sky Eye.\nAdds 1 extra Time Lag."
+				"description": "{Mortal Aspect}\nDeals double damage to targets with Sky Eye and adds 1 extra Time Lag."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -1753,7 +1753,7 @@
 					"aspect": "sky"
 				},
 				"icon": "aom/atlantean/abicons/godOranos.png",
-				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -1974,7 +1974,7 @@
 					"aspect": "time"
 				},
 				"icon": "aom/atlantean/abicons/godKronos.png",
-				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -2205,7 +2205,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/godGaia.png",
-				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -2418,7 +2418,7 @@
 					"aspect": "time"
 				},
 				"icon": "aom/atlantean/abicons/godKronos.png",
-				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -2648,7 +2648,7 @@
 					"aspect": "sky"
 				},
 				"icon": "aom/atlantean/abicons/godOranos.png",
-				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -2880,7 +2880,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/godGaia.png",
-				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -3106,7 +3106,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/godGaia.png",
-				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -3323,7 +3323,7 @@
 					"aspect": "time"
 				},
 				"icon": "aom/atlantean/abicons/godKronos.png",
-				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -3530,7 +3530,7 @@
 					"aspect": "sky"
 				},
 				"icon": "aom/atlantean/abicons/godOranos.png",
-				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -3780,7 +3780,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/godGaia.png",
-				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -3987,7 +3987,7 @@
 					"aspect": "time"
 				},
 				"icon": "aom/atlantean/abicons/godKronos.png",
-				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -4242,7 +4242,7 @@
 					"aspect": "sky"
 				},
 				"icon": "aom/atlantean/abicons/godOranos.png",
-				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -4448,7 +4448,7 @@
 					"aspect": "sky"
 				},
 				"icon": "aom/atlantean/abicons/godOranos.png",
-				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Oranos · Sky Aspect}\nAttacks mark Sky Eye. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -4618,7 +4618,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to Fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -4676,7 +4676,7 @@
 					"surgeOnce": true
 				},
 				"icon": "aom/atlantean/abicons/godKronos.png",
-				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Kronos · Time Aspect}\nAttacks add Time Lag. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -4842,7 +4842,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to Fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -4924,7 +4924,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/godGaia.png",
-				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Gaia · Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -5090,7 +5090,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to Fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -5152,7 +5152,7 @@
 				"addInfo": {
 					"guaranteed": false
 				},
-				"description": "{Reshape}\n40% of the stack rises\nafter it dies, 1/battle.",
+				"description": "{Reshape}\nOnce per battle, 40% of the stack rises again after it dies.",
 				"icon": "aom/atlantean/abicons/reform.png"
 			}
 		},
@@ -5580,7 +5580,7 @@
 			"rend": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 20,
-				"description": "{Rend}\nAttacks ignore 20%\nof the target's Defense.",
+				"description": "{Rend}\nWhen attacking, ignores 20% of the defender's Defense skill.",
 				"icon": "aom/atlantean/abicons/rend.png"
 			},
 			"fireproof": {
@@ -6007,7 +6007,7 @@
 			},
 			"swarm": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{Swarm}\nAttacks are not\nretaliated.",
+				"description": "{Swarm}\nEnemies cannot retaliate against this unit's melee attacks.",
 				"icon": "aom/atlantean/abicons/swarm.png"
 			}
 		},
@@ -6201,7 +6201,7 @@
 				"val": 4,
 				"addInfo": {},
 				"icon": "aom/atlantean/abicons/heal.png",
-				"description": "{Heal}\nHeals adjacent allies\n4 HP each round."
+				"description": "{Heal}\nHeals adjacent allies by 4 hit points every round."
 			},
 			"mender": {
 				"type": "AOM_MENDER",
@@ -6634,7 +6634,7 @@
 			"regrow": {
 				"type": "HP_REGENERATION",
 				"val": 15,
-				"description": "{Renewal}\nRestores 15 Hit Points\nat the start of each round.",
+				"description": "{Renewal}\nHeals 15 hit points every round.",
 				"icon": "aom/atlantean/abicons/regrow.png",
 				"stacking": "aomDryadExpRegen"
 			}
@@ -7501,7 +7501,7 @@
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
-				"description": "{Scorching Body}\nMelee attackers take 20%\nof their damage as fire.",
+				"description": "{Scorching Body}\nMelee attackers take 20% of their damage as fire.",
 				"icon": "aom/atlantean/abicons/scorch.png"
 			}
 		},
@@ -8159,7 +8159,7 @@
 				],
 				"propagationUpdater": "BONUS_OWNER_UPDATER",
 				"stacking": "aomOracleOmen",
-				"description": "{Ill Omen}\nAll enemies get -1 Luck.\nDoes not stack.",
+				"description": "{Ill Omen}\nReduces enemy luck by 1. Does not stack.",
 				"icon": "aom/atlantean/abicons/omen.png"
 			}
 		},
@@ -8352,7 +8352,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomBigMark",
 				"val": 30,
-				"description": "{Giant Slayer}\n+30% dmg vs 2-hex units.\nIgnores Jousting bonus.",
+				"description": "{Giant Slayer}\nDeals 30% extra damage to two-hex units. Takes no extra damage from Jousting.",
 				"icon": "aom/atlantean/abicons/bigHate.png"
 			},
 			"bigHate": {
@@ -8546,7 +8546,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "SIEGE_WEAPON",
 				"val": 100,
-				"description": "{Wrecker}\n+100% damage to war\nmachines and constructs.",
+				"description": "{Wrecker}\nDeals 100% extra damage to war machines and constructs.",
 				"icon": "aom/atlantean/abicons/wreck.png"
 			},
 			"wreckMech": {
@@ -8559,7 +8559,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 40,
-				"description": "{Heavy Armor}\nTakes 40% less\nranged damage.",
+				"description": "{Heavy Armor}\nReduces physical damage from ranged attacks by 40%.",
 				"icon": "aom/atlantean/abicons/heavyArmor.png"
 			}
 		},
@@ -9667,13 +9667,13 @@
 			"ram": {
 				"type": "CATAPULT",
 				"subtype": "cyclopsShot",
-				"description": "{Battering Ram}\nCan attack walls\nduring sieges.",
+				"description": "{Battering Ram}\nCan attack walls during sieges.",
 				"icon": "aom/atlantean/abicons/ram.png"
 			},
 			"regrow": {
 				"type": "HP_REGENERATION",
 				"val": 40,
-				"description": "{Regeneration}\nRestores 40 Hit Points\nat the start of each round.",
+				"description": "{Regeneration}\nHeals 40 hit points every round.",
 				"icon": "aom/atlantean/abicons/regen.png",
 				"stacking": "aomBehemothExpRegen"
 			}
@@ -9834,7 +9834,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to Fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -9882,7 +9882,7 @@
 					"aspect": "earth"
 				},
 				"icon": "aom/atlantean/abicons/lush.png",
-				"description": "{Earth Aspect}\nGrows Lush Ground.\nAscendant: Spd+2 Dmg+15%"
+				"description": "{Earth Aspect}\nGrows Lush Ground. When ascendant, gains +2 Speed and +15% damage."
 			},
 			"aspectMark": {
 				"type": "AOM_ASPECT",
@@ -10064,7 +10064,7 @@
 				],
 				"propagationUpdater": "BONUS_OWNER_UPDATER",
 				"stacking": "aomOracleOmen",
-				"description": "{Ill Omen}\nAll enemy troops\nget -1 Luck.",
+				"description": "{Ill Omen}\nReduces enemy luck by 1.",
 				"icon": "aom/atlantean/abicons/omen.png"
 			},
 			"castsAmount": {

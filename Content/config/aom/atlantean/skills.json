@@ -241,7 +241,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Divine Echo}\n\nAfter the hero casts an Atlantean god power, it has a 30% chance to echo:\nthe same power takes effect once more on a random target, at half strength and at no Spell Point cost.\n\n {#F800F8|Synergies} \n {#002366|Moss Titans}: Moss Titans get +2 Attack and Defense.\n {#D7D7D7|Sorcery}: Echo chance +10%.\n {#D7D7D7|Luck}: all your troops get +1 Luck in a round when an Echo occurs.\n {#D7D7D7|Triune Order}: in a round when an Echo occurs, troops of the patron god's Aspect are ascendant.",
+			"description": "{Basic Divine Echo}\n\nAfter the hero casts an Atlantean god power, it has a 30% chance to echo:\nthe same power takes effect once more on a random target, at half strength and at no Spell Point cost.\n\n {#F800F8|Synergies} \n {#002366|Moss Titans}: Moss Titans get +2 Attack and Defense.\n {#D7D7D7|Sorcery}: increases the Echo chance by 10%.\n {#D7D7D7|Luck}: all your troops get +1 Luck in a round when an Echo occurs.\n {#D7D7D7|Triune Order}: in a round when an Echo occurs, troops of the patron god's Aspect are ascendant.",
 			"images": {
 				"small": "aom/atlantean/skills/aomEcho_basic_32",
 				"medium": "aom/atlantean/skills/aomEcho_basic_44",
@@ -257,7 +257,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Divine Echo}\n\nAfter the hero casts an Atlantean god power, it has a 45% chance to echo:\nthe same power takes effect once more on a random target, at half strength and at no Spell Point cost.\n\n {#F800F8|Synergies} \n {#002366|Moss Titans}: Moss Titans get +2 Attack and Defense.\n {#D7D7D7|Sorcery}: Echo chance +10%.\n {#D7D7D7|Luck}: all your troops get +1 Luck in a round when an Echo occurs.\n {#D7D7D7|Triune Order}: in a round when an Echo occurs, troops of the patron god's Aspect are ascendant.",
+			"description": "{Advanced Divine Echo}\n\nAfter the hero casts an Atlantean god power, it has a 45% chance to echo:\nthe same power takes effect once more on a random target, at half strength and at no Spell Point cost.\n\n {#F800F8|Synergies} \n {#002366|Moss Titans}: Moss Titans get +2 Attack and Defense.\n {#D7D7D7|Sorcery}: increases the Echo chance by 10%.\n {#D7D7D7|Luck}: all your troops get +1 Luck in a round when an Echo occurs.\n {#D7D7D7|Triune Order}: in a round when an Echo occurs, troops of the patron god's Aspect are ascendant.",
 			"images": {
 				"small": "aom/atlantean/skills/aomEcho_advanced_32",
 				"medium": "aom/atlantean/skills/aomEcho_advanced_44",
@@ -273,7 +273,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Divine Echo}\n\nAfter the hero casts an Atlantean god power, it has a 60% chance to echo:\nthe same power takes effect once more on a random target, at half strength and at no Spell Point cost.\n\n {#F800F8|Synergies} \n {#002366|Moss Titans}: Moss Titans get +2 Attack and Defense.\n {#D7D7D7|Sorcery}: Echo chance +10%.\n {#D7D7D7|Luck}: all your troops get +1 Luck in a round when an Echo occurs.\n {#D7D7D7|Triune Order}: in a round when an Echo occurs, troops of the patron god's Aspect are ascendant.",
+			"description": "{Expert Divine Echo}\n\nAfter the hero casts an Atlantean god power, it has a 60% chance to echo:\nthe same power takes effect once more on a random target, at half strength and at no Spell Point cost.\n\n {#F800F8|Synergies} \n {#002366|Moss Titans}: Moss Titans get +2 Attack and Defense.\n {#D7D7D7|Sorcery}: increases the Echo chance by 10%.\n {#D7D7D7|Luck}: all your troops get +1 Luck in a round when an Echo occurs.\n {#D7D7D7|Triune Order}: in a round when an Echo occurs, troops of the patron god's Aspect are ascendant.",
 			"images": {
 				"small": "aom/atlantean/skills/aomEcho_expert_32",
 				"medium": "aom/atlantean/skills/aomEcho_expert_44",
