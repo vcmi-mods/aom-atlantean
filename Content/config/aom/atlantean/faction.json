@@ -1,7 +1,7 @@
 {
 	"aomAtlantean": {
 		"name": "Atlantis",
-		"description": "{Atlantis}\nAlignment: Neutral, Lawful\nNative Terrain: Grass\nLocation: Enroth - the Atlantis Isles in the Western Ocean\nAtlantis is the kingdom of the ten kings in the ocean west of Enroth, its capital Poseidonia ringed by three canals. The Atlanteans once revered the god of the sea; later they turned their backs on the Olympians to serve the three Titans Kronos, Oranos and Gaia, and with divine power and ingenuity they command automatons and creatures of myth. After the home island sank beneath the sea, the survivors rebuilt their ring-shaped cities on many shores, where they await the return of the Titans.",
+		"description": "{Atlantis}\nAlignment: Neutral, Lawful\nNative Terrain: Grass\nLocation: Enroth - the Atlantis Isles in the Western Ocean\nAtlantis is the kingdom of the ten kings in the ocean west of Enroth, its capital Poseidonia ringed by three canals. The Atlanteans once revered the god of the sea; later they turned their backs on the Olympians to serve the three Titans Kronos, Oranos and Gaia, and with divine power and ingenuity they command automatons and creatures of myth. After the home island sank beneath the sea, the survivors rebuilt their ring-shaped cities on many shores, where they await the return of the Titans.\n\n{How to play}: every creature belongs to Sky, Time or Earth. Sky troops mark targets for easy shots, Time troops slow enemies and can stop them for a round, and Earth troops leave healing ground under their feet. The hero's patron god strengthens one of the three. Each round one of them is ascendant and gains speed and damage. The in-game wiki (F1) has a full page.",
 		"alignment": "neutral",
 		"nativeTerrain": [
 			"grass"
@@ -240,7 +240,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"requires": [
 						"allOf",
@@ -258,7 +258,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingLvl3"
 				},
@@ -268,7 +268,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingUpLvl3",
 					"mode": "auto"
@@ -279,7 +279,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"requires": [
 						"allOf",
@@ -297,7 +297,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingLvl4"
 				},
@@ -307,7 +307,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingUpLvl4",
 					"mode": "auto"
@@ -376,7 +376,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"mercury": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingLvl6"
 				},
@@ -386,7 +387,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"sulfur": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingUpLvl6",
 					"mode": "auto"

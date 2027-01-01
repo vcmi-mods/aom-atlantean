@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.78",
+	"version": "0.0.79",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-atlantean",
 	"modType": "Expansion",
@@ -68,6 +68,10 @@
 		],
 		"0.0.78": [
 			"Creature abilities, hero specialties and skills are described in the style of the original game: short full sentences instead of notes and symbols. No rules or numbers changed"
+		],
+		"0.0.79": [
+			"The town description now explains how the town plays: Sky, Time and Earth",
+			"Dwellings no longer cost mostly crystal: level 3 now costs mercury, level 4 sulfur, and the higher levels are spread over crystal, mercury and sulfur. The total amount of rare resources is unchanged"
 		]
 	},
 	"creatures": [
